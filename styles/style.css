@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: grid;
+    flex-direction: row-reverse;
+    background-color: #f5e1f3;
+}
+
+.container_inicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container_candidatos{
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    padding: 50px;
+}
+
+.container_lula{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.photo_lula{
+    max-height: 29vh;    
+}
+
+.photo_bolsonaro{
+    max-height: 38vh;
+}
+
+.container_bolsonaro{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container__botao{
+    background: #2894e7;
+    border-radius: 8px;
+    padding: 10px 30px 10px 30px;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
+
+}
+
+.container__input{
+    padding: 5px 1px 5px 1px;
+
+}
+
+.container_avisos{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.container_avisos_paragrafo{
+    padding: 1px;
+}
+
+.paragrafo_footer{
+    display: flex;
+    justify-content: center;
+    background-color: #f7d708;
+    padding: 20px;
+    margin: 50px;
+}

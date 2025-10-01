@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+    <title>Eleições 2025</title>
+</head>
+
+
+<header>
+</header>
+
+<body>
+    <div class="container_inicio">
+        <h1>Eleições 2025</h1>
+        <h2>Vote em seu candito para Presidente.</h2>
+    </div>
+    
+    <div class="container_candidatos">
+        <div class="container_lula">
+            <img src="./assets/lula.jpeg" class="photo_lula" alt="Candidato Lula">
+            <button onclick="votar('lula')" class="container__botao">Votar no Lula</button>
+            <input type="number" id="inputLula" class="container__input" disabled readonly>
+        </div>
+
+        <div class="container_bolsonaro">
+            <img src="./assets/bolsonaro.jpeg" class="photo_bolsonaro" alt="candidato Bolsonaro">
+            <button onclick="votar('bolsonaro')" class="container__botao">Votar no Bolsonaro</button>
+            <input type="number" id="inputBolsonaro" class="container__input" disabled readonly>
+        </div>
+    </div>
+    <div class="container_avisos">
+        <p class="container_avisos_paragrafo">Após estar logado você pode votar apenas uma vez. VOCÊ PODE VOTAR APÓS ESTAR LOGADO</p>
+        <p class="container_avisos_paragrafo">Acompanhe em tempo real a votação em todo o país.</p>
+        <p class="container_avisos_paragrafo">A contagem de voto segue simultaneamente nesse segundo turno.</p>
+        <p class="container_avisos_paragrafo"> Você pode acompanhar a contagem de voto pelo contador de voto que está abaixo do botão de votação.</p>
+    </div>
+
+    <script src="app.js" defer></script>
+</body>
+
+
+<footer>
+    <p class="paragrafo_footer">O tribunal Superior Eleitora não envia e-mails a eleitores para comunicar qual candidato o eleitor votou.</p>
+</footer>
